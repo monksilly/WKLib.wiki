@@ -74,7 +74,7 @@ public class MainWindow : WKLibWindow
 ```
 
 Declaring the example window
-```
+```c#
 public static class WindowsDeclarations
 {
     public static MainWindow MainWin = new MainWindow();
