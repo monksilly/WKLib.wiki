@@ -1,4 +1,7 @@
 # Creating the API
+
+API calls are controlled through the WKLibAPI class, creating a new API instance is done through `WKLibAPI.Create(PLUGIN_NAME, PLUGIN_GUID)`, It is recommended to use 1 instance per plugin.
+
 ```c#
 using WKLib.API;
 
