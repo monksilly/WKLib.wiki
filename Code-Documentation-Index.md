@@ -1,4 +1,4 @@
-# How to implement WKLib
+# Creating the API
 ```c#
 using WKLib.API;
 
