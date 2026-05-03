@@ -14,7 +14,8 @@ public sealed class Plugin : BaseUnityPlugin
 
     private void Awake()
     {
-        WKLibAPI.AddWindow(new MainWindow());
+        WKLibAPI.AddToModList(new ModListTab());
+        WKLibAPI.AddWindow(WindowsDeclarations.MainWin);
     }
 }
 ```
@@ -69,6 +70,31 @@ public class MainWindow : WKLibWindow
         var pressedKey = InputUtility.GetKeyDown(KeyCode.LeftControl); // Also works on draw
         if (pressedKey)
             Debug.Log("Left control is pressed!");
+    }
+}
+```
+
+Declaring the example window
+```
+public static class WindowsDeclarations
+{
+    public static MainWindow MainWin = new MainWindow();
+}
+```
+
+Adding the example window to the Mod list
+```c#
+public class ModListTab : WKLib.API.UI.ModTab
+{
+    public override string DisplayName => "My mod tab name";
+    
+    public override void DrawSubMenu(ImGui gui)
+    {
+        if (gui.Button("My main window"))
+        {
+            MainWin.isOpen = !MainWin.isOpen;
+        } 
+        
     }
 }
 ```
