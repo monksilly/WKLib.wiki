@@ -34,7 +34,6 @@ public class MainWindow : WKLibWindow
     
     public MainWindow()
     {
-        isMainConfigWindow = true; // If true, it will show this window on the Mod List, so it can be opened
         isOpen = false;
     }
     
