@@ -5,14 +5,10 @@ API calls are controlled through the WKLibAPI class, creating a new API instance
 ```c#
 using WKLib.API;
 
-[BepInPlugin(PLUGIN_GUID, PLUGIN_NAME, PLUGIN_VERSION)]
 [BepInDependency(WKLibPlugin.GUID, BepInDependency.DependencyFlags.HardDependency)]
 public sealed class Plugin : BaseUnityPlugin
 {    
-    public const string PLUGIN_GUID = "com.someone.something";
-    public const string PLUGIN_NAME = "Something";
-    public const string PLUGIN_VERSION = "1.0.0";
-
+    // ...
     public static WKLibAPI WKLibAPI = WKLibAPI.Create(PLUGIN_NAME, PLUGIN_GUID);
 
     private void Awake()
