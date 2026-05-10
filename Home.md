@@ -16,3 +16,6 @@ The wiki is in WIP state, so if you have any feedback please post it.
 - [Saving and loading values](https://github.com/monksilly/WKLib/wiki/3.-Configuration)
 - [UI and windows](https://github.com/monksilly/WKLib/wiki/4.-UI-and-windows)
 - [Input and keybinds](https://github.com/monksilly/WKLib/wiki/5.-Input-and-keybinds)
+
+Other
+- [Building WKLib guide](https://github.com/monksilly/WKLib/wiki/6.-Building WKLib guide.md)
