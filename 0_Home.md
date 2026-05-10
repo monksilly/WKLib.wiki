@@ -11,8 +11,8 @@ The wiki is in WIP state, so if you have any feedback please post it.
 
 ## Pages
 
-* [Setup](1F_Setup.md)
-- [Quick start](Quick%20start.md)
-- [Saving and loading values](Configuration.md)
-- [UI and windows](UI%20and%20windows.md)
-- [Input and keybinds](Input%20and%20keybinds.md)
+- [Setup](1_Setup.md)
+- [Quick start](2_Quick%20start.md)
+- [Saving and loading values](3_Configuration.md)
+- [UI and windows](4_UI%20and%20windows.md)
+- [Input and keybinds](5_Input%20and%20keybinds.md)
