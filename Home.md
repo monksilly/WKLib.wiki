@@ -11,8 +11,8 @@ The wiki is in WIP state, so if you have any feedback please post it.
 
 ## Pages
 
-- [Setup](1.%20Setup.md)
-- [Quick start](2.%20Quick%20start.md)
-- [Saving and loading values](3.%20Configuration.md)
-- [UI and windows](4.%20UI%20and%20windows.md)
-- [Input and keybinds](5.%20Input%20and%20keybinds.md)
+- [Setup](https://github.com/monksilly/WKLib/wiki/1.-Setup)
+- [Quick start](https://github.com/monksilly/WKLib/wiki/2.-Quick-start)
+- [Saving and loading values](https://github.com/monksilly/WKLib/wiki/3.-Configuration)
+- [UI and windows](https://github.com/monksilly/WKLib/wiki/4.-UI-and-windows)
+- [Input and keybinds](https://github.com/monksilly/WKLib/wiki/5.-Input-and-keybinds)
