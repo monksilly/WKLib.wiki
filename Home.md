@@ -18,4 +18,4 @@ The wiki is in WIP state, so if you have any feedback please post it.
 - [Input and keybinds](https://github.com/monksilly/WKLib/wiki/5.-Input-and-keybinds)
 
 Other
-- [Building WKLib guide](https://github.com/monksilly/WKLib/wiki/6.-Building WKLib guide.md)
+- [Building WKLib guide](https://github.com/monksilly/WKLib/wiki/6.-Building-WKLib-guide.md)
