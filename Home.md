@@ -19,4 +19,4 @@ The wiki is in WIP state, so if you have any feedback please post it.
 - [Using Asset Service](https://github.com/monksilly/WKLib/wiki/6.-Using-Asset-Service)
 
 Other
-- [Building WKLib guide](https://github.com/monksilly/WKLib/wiki/7.-Building-WKLib-guide.md)
+- [Building WKLib guide](https://github.com/monksilly/WKLib/wiki/7.-Building-WKLib-guide)
