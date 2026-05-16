@@ -13,7 +13,7 @@ The wiki is in WIP state, so if you have any feedback please post it.
 
 - [Setup](https://github.com/monksilly/WKLib/wiki/1.-Setup)
 - [Quick start](https://github.com/monksilly/WKLib/wiki/2.-Quick-start)
-- [Saving and loading values](https://github.com/monksilly/WKLib/wiki/3.-Configuration)
+- [Creating, saving and loading configs](https://github.com/monksilly/WKLib/wiki/3.-Creating,-saving-and-loading-configs)
 - [UI and windows](https://github.com/monksilly/WKLib/wiki/4.-UI-and-windows)
 - [Input and keybinds](https://github.com/monksilly/WKLib/wiki/5.-Input-and-keybinds)
 - [Using Asset Service](https://github.com/monksilly/WKLib/wiki/6.-Using-Asset-Service)
